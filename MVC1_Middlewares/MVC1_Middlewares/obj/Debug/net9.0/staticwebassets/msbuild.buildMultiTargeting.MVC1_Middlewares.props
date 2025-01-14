@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MVC1_Middlewares.props" />
+</Project>

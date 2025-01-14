@@ -1,0 +1,196 @@
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\appsettings.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.staticwebassets.runtime.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.staticwebassets.endpoints.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.exe
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.deps.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.runtimeconfig.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.dll
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.pdb
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.AssemblyInfoInputs.cache
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.AssemblyInfo.cs
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.csproj.CoreCompileInputs.cache
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.RazorAssemblyInfo.cache
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.RazorAssemblyInfo.cs
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\scopedcss\bundle\MVC_WebApplication.styles.css
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\scopedcss\projectbundle\MVC_WebApplication.bundle.scp.css
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\3e3tp1fnrp-b9sayid5wm.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\hjfbygnflm-61n19gt1b8.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\nn5e5kdn83-xtxxf3hu2r.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\54ni6upr14-bqjiyaj88i.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\kcoebl2r9s-c2jlpeoesf.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\59pn5ppsgu-erw9l3u2r3.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\qhwddsjkgk-aexeepp0ev.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\iauaq6ptv6-d7shbmvgxk.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\5lbyfxwefw-ausgxo2sd3.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\19admum27r-k8d9w2qqmf.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\trgudcmgis-cosvhxvwiu.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\omljw9qmgv-ub07r2b239.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\b8xujq8lj0-fvhpjtyr6v.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\ch047vy3vr-b7pk76d08c.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\7gk9otlarj-fsbi9cje9m.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\t2of9xl4qz-rzd6atqjts.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\vt6fuctpny-ee0r1s7dh0.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\oq7p8rr92g-dxx9fxp4il.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\8yvspcdif3-jd9uben2k1.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\1pvownienn-khv3u5hwcm.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\ccuh35l6kf-r4e9w2rdcm.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\orygenxx0t-lcd1t2u6c8.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\mvwett0qcp-c2oey78nd0.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\usbvc3schr-tdbxkamptv.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\owij23vron-j5mq2jizvt.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\1ur7m07uwb-06098lyss8.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\3nn10o3ngp-nvvlpmu67g.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\smyi29bhxs-s35ty4nyc5.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\y2c6xqzae0-pj5nd1wqec.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\csd3mf9pgh-46ein0sx1k.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\oax390vb0c-v0zj4ognzu.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\f3f7noebnm-37tfw0ft22.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\cj96cf6j2n-hrwsygsryq.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\i741viprh2-pk9g2wxc8p.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\kpzt825n95-ft3s53vfgj.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\qpdtlgbhsw-6cfz1n2cew.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\zkv0mz8eyn-6pdc2jztkx.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\b4zw46vpvx-493y06b0oq.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\xggijhqspj-iovd86k7lj.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\c46finpj78-vr1egmr9el.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\xehfsiis10-kbrnm935zg.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\b730ss8gc3-jj8uyg4cgr.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\gt7u5sbea2-y7v9cxd14o.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\pheon57gx3-notf2xhcfb.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\s28k57pebs-h1s4sie4z3.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\14ju3l415g-63fj8s7r0e.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\ylle997vu1-0j3bgjxly4.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\h4xuhrfmky-47otxtyo56.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\2baoo6gk9x-4v8eqarkd7.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\cmxbspnnd7-356vix0kms.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\pwtaulu3fh-83jwlth58m.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\216prz3ibi-mrlpezrjn3.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\nmnu6fyyif-lzl9nlhx6b.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\0jhgghwysu-ag7o75518u.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\9c453tsgdi-x0q3zqp4vz.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\9f3f18iw9h-0i3buxo5is.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\uqutdq832c-o1o13a6vjx.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\pj0gzjdc4v-ttgo8qnofa.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\29h1tr1ftj-2z0ns9nrw6.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\5qcxgnxsts-muycvpuwrr.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\4my3l1dqup-87fc7y1x7t.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\yx27oxwvpd-mlv21k5csn.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\ulxuchil14-y0kircwajr.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\d884q54h0w-y0kircwajr.gz
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.MVC_WebApplication.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.MVC_WebApplication.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.build.MVC_WebApplication.props
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MVC_WebApplication.props
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MVC_WebApplication.props
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.dll
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\refint\MVC_WebApplication.dll
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.pdb
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.genruntimeconfig.cache
+C:\Users\Waqar Ahmed\Downloads\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\ref\MVC_WebApplication.dll
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\appsettings.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.staticwebassets.runtime.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.staticwebassets.endpoints.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.exe
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.deps.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.runtimeconfig.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.dll
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\bin\Debug\net9.0\MVC_WebApplication.pdb
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.AssemblyInfoInputs.cache
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.AssemblyInfo.cs
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.csproj.CoreCompileInputs.cache
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.RazorAssemblyInfo.cache
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.RazorAssemblyInfo.cs
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\scopedcss\bundle\MVC_WebApplication.styles.css
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\scopedcss\projectbundle\MVC_WebApplication.bundle.scp.css
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\3e3tp1fnrp-b9sayid5wm.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\hjfbygnflm-61n19gt1b8.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\nn5e5kdn83-xtxxf3hu2r.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\54ni6upr14-bqjiyaj88i.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\kcoebl2r9s-c2jlpeoesf.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\59pn5ppsgu-erw9l3u2r3.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\qhwddsjkgk-aexeepp0ev.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\iauaq6ptv6-d7shbmvgxk.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\5lbyfxwefw-ausgxo2sd3.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\19admum27r-k8d9w2qqmf.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\trgudcmgis-cosvhxvwiu.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\omljw9qmgv-ub07r2b239.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\b8xujq8lj0-fvhpjtyr6v.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\ch047vy3vr-b7pk76d08c.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\7gk9otlarj-fsbi9cje9m.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\t2of9xl4qz-rzd6atqjts.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\vt6fuctpny-ee0r1s7dh0.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\oq7p8rr92g-dxx9fxp4il.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\8yvspcdif3-jd9uben2k1.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\1pvownienn-khv3u5hwcm.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\ccuh35l6kf-r4e9w2rdcm.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\orygenxx0t-lcd1t2u6c8.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\mvwett0qcp-c2oey78nd0.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\usbvc3schr-tdbxkamptv.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\owij23vron-j5mq2jizvt.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\1ur7m07uwb-06098lyss8.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\3nn10o3ngp-nvvlpmu67g.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\smyi29bhxs-s35ty4nyc5.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\y2c6xqzae0-pj5nd1wqec.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\csd3mf9pgh-46ein0sx1k.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\oax390vb0c-v0zj4ognzu.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\f3f7noebnm-37tfw0ft22.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\cj96cf6j2n-hrwsygsryq.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\i741viprh2-pk9g2wxc8p.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\kpzt825n95-ft3s53vfgj.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\qpdtlgbhsw-6cfz1n2cew.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\zkv0mz8eyn-6pdc2jztkx.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\b4zw46vpvx-493y06b0oq.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\xggijhqspj-iovd86k7lj.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\c46finpj78-vr1egmr9el.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\xehfsiis10-kbrnm935zg.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\b730ss8gc3-jj8uyg4cgr.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\gt7u5sbea2-y7v9cxd14o.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\pheon57gx3-notf2xhcfb.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\s28k57pebs-h1s4sie4z3.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\14ju3l415g-63fj8s7r0e.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\ylle997vu1-0j3bgjxly4.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\h4xuhrfmky-47otxtyo56.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\2baoo6gk9x-4v8eqarkd7.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\cmxbspnnd7-356vix0kms.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\pwtaulu3fh-83jwlth58m.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\216prz3ibi-mrlpezrjn3.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\nmnu6fyyif-lzl9nlhx6b.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\0jhgghwysu-ag7o75518u.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\9c453tsgdi-x0q3zqp4vz.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\9f3f18iw9h-0i3buxo5is.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\uqutdq832c-o1o13a6vjx.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\pj0gzjdc4v-ttgo8qnofa.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\29h1tr1ftj-2z0ns9nrw6.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\5qcxgnxsts-muycvpuwrr.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\4my3l1dqup-87fc7y1x7t.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\yx27oxwvpd-mlv21k5csn.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\ulxuchil14-y0kircwajr.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\compressed\d884q54h0w-y0kircwajr.gz
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.MVC_WebApplication.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.MVC_WebApplication.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.build.MVC_WebApplication.props
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.MVC_WebApplication.props
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.MVC_WebApplication.props
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.pack.json
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.dll
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\refint\MVC_WebApplication.dll
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.pdb
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\MVC_WebApplication.genruntimeconfig.cache
+C:\Users\Waqar Ahmed\Desktop\.NET Core 9 MVC Course\MVC_WebApplication\MVC_WebApplication\obj\Debug\net9.0\ref\MVC_WebApplication.dll
