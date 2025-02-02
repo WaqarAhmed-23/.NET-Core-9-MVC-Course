@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\MVC3_ConventionBasedRoutingWithEmpty.props" />
+</Project>

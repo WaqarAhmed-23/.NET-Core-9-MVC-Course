@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC3_ConventionBasedRoutingWithEmpty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{452A760F-D1E3-43A6-9775-0B53B139444D}|MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty.csproj|c:\\users\\waqar ahmed\\desktop\\.net core 9 mvc course\\mvc3_conventionbasedroutingwithempty\\mvc3_conventionbasedroutingwithempty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{452A760F-D1E3-43A6-9775-0B53B139444D}|MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty.csproj|solutionrelative:mvc3_conventionbasedroutingwithempty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{452A760F-D1E3-43A6-9775-0B53B139444D}|MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty.csproj|c:\\users\\waqar ahmed\\desktop\\.net core 9 mvc course\\mvc3_conventionbasedroutingwithempty\\mvc3_conventionbasedroutingwithempty\\mycontrollers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{452A760F-D1E3-43A6-9775-0B53B139444D}|MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty.csproj|solutionrelative:mvc3_conventionbasedroutingwithempty\\mycontrollers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{452A760F-D1E3-43A6-9775-0B53B139444D}|MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty.csproj|c:\\users\\waqar ahmed\\desktop\\.net core 9 mvc course\\mvc3_conventionbasedroutingwithempty\\mvc3_conventionbasedroutingwithempty\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{452A760F-D1E3-43A6-9775-0B53B139444D}|MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty.csproj|solutionrelative:mvc3_conventionbasedroutingwithempty\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty\\Program.cs",
+              "RelativeDocumentMoniker": "MVC3_ConventionBasedRoutingWithEmpty\\Program.cs",
+              "ToolTip": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty\\Program.cs",
+              "RelativeToolTip": "MVC3_ConventionBasedRoutingWithEmpty\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T14:56:11.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty\\MyControllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVC3_ConventionBasedRoutingWithEmpty\\MyControllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty\\MyControllers\\HomeController.cs",
+              "RelativeToolTip": "MVC3_ConventionBasedRoutingWithEmpty\\MyControllers\\HomeController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T14:52:03.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVC3_ConventionBasedRoutingWithEmpty\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC3_ConventionBasedRoutingWithEmpty\\MVC3_ConventionBasedRoutingWithEmpty\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVC3_ConventionBasedRoutingWithEmpty\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-02-02T14:46:44.816Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

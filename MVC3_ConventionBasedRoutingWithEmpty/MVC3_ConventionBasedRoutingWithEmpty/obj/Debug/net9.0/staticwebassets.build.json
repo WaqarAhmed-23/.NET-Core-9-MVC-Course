@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "3xB25mmkjFggzaDAF5Z3pEVyGMf3y4bNo9US6rG6R9M=",
+  "Source": "MVC3_ConventionBasedRoutingWithEmpty",
+  "BasePath": "_content/MVC3_ConventionBasedRoutingWithEmpty",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
