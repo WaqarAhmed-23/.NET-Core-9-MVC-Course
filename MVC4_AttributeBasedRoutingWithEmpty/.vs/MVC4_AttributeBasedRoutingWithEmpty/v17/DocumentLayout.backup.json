@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC4_AttributeBasedRoutingWithEmpty\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{602D0E38-7ED3-4B92-9CA0-40EFD45B268B}|MVC4_AttributeBasedRoutingWithEmpty\\MVC4_AttributeBasedRoutingWithEmpty.csproj|c:\\users\\waqar ahmed\\desktop\\.net core 9 mvc course\\mvc4_attributebasedroutingwithempty\\mvc4_attributebasedroutingwithempty\\attributebasedroutecontrollers\\attributebasedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602D0E38-7ED3-4B92-9CA0-40EFD45B268B}|MVC4_AttributeBasedRoutingWithEmpty\\MVC4_AttributeBasedRoutingWithEmpty.csproj|solutionrelative:mvc4_attributebasedroutingwithempty\\attributebasedroutecontrollers\\attributebasedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{602D0E38-7ED3-4B92-9CA0-40EFD45B268B}|MVC4_AttributeBasedRoutingWithEmpty\\MVC4_AttributeBasedRoutingWithEmpty.csproj|c:\\users\\waqar ahmed\\desktop\\.net core 9 mvc course\\mvc4_attributebasedroutingwithempty\\mvc4_attributebasedroutingwithempty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{602D0E38-7ED3-4B92-9CA0-40EFD45B268B}|MVC4_AttributeBasedRoutingWithEmpty\\MVC4_AttributeBasedRoutingWithEmpty.csproj|solutionrelative:mvc4_attributebasedroutingwithempty\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AttributeBasedController.cs",
+              "DocumentMoniker": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC4_AttributeBasedRoutingWithEmpty\\MVC4_AttributeBasedRoutingWithEmpty\\AttributeBasedRouteControllers\\AttributeBasedController.cs",
+              "RelativeDocumentMoniker": "MVC4_AttributeBasedRoutingWithEmpty\\AttributeBasedRouteControllers\\AttributeBasedController.cs",
+              "ToolTip": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC4_AttributeBasedRoutingWithEmpty\\MVC4_AttributeBasedRoutingWithEmpty\\AttributeBasedRouteControllers\\AttributeBasedController.cs",
+              "RelativeToolTip": "MVC4_AttributeBasedRoutingWithEmpty\\AttributeBasedRouteControllers\\AttributeBasedController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwCsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T12:47:38.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC4_AttributeBasedRoutingWithEmpty\\MVC4_AttributeBasedRoutingWithEmpty\\Program.cs",
+              "RelativeDocumentMoniker": "MVC4_AttributeBasedRoutingWithEmpty\\Program.cs",
+              "ToolTip": "C:\\Users\\Waqar Ahmed\\Desktop\\.NET Core 9 MVC Course\\MVC4_AttributeBasedRoutingWithEmpty\\MVC4_AttributeBasedRoutingWithEmpty\\Program.cs",
+              "RelativeToolTip": "MVC4_AttributeBasedRoutingWithEmpty\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-03T12:47:32.242Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
