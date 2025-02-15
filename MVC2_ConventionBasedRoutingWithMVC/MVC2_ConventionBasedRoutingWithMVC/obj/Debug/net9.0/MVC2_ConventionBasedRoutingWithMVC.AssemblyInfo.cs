@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVC2_ConventionBasedRoutingWithMVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f405f9babe59d0b54e2919ed5b62b659dd3a196c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0b5137af7ed579ecc0b66dff3f1b64aacfc7954")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVC2_ConventionBasedRoutingWithMVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVC2_ConventionBasedRoutingWithMVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
